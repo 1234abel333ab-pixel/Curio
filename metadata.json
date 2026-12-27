@@ -1,0 +1,6 @@
+{
+  "name": "Curio",
+  "description": "An interactive pocket learning companion with illustrated lessons, active-recall flashcards, quizzes, and progress tracking across Science, History, Logic, and Arts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

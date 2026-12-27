@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">Curio</string>
+
+    <!-- Navigation -->
+    <string name="nav_learn">Learn</string>
+    <string name="nav_cards">Cards</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="nav_progress">Progress</string>
+
+    <!-- Home / Learn -->
+    <string name="greeting_subtitle">DAILY POCKET ACADEMY</string>
+    <string name="hero_continue_label">CONTINUE LEARNING</string>
+    <string name="hero_start_label">FEATURED LESSON</string>
+    <string name="hero_cta_resume">Resume Lesson</string>
+    <string name="hero_cta_start">Start Lesson</string>
+    <string name="stat_streak">Streak</string>
+    <string name="stat_xp">XP</string>
+    <string name="stat_mastered">Done</string>
+    <string name="section_subjects">Explore Subjects</string>
+    <string name="filter_all">All</string>
+    <string name="empty_search_title">No lessons match</string>
+    <string name="empty_search_body">Try selecting a different subject filter to keep exploring.</string>
+    <string name="search_placeholder">Search lessons and topics…</string>
+    <string name="clear_search">Clear search</string>
+
+    <!-- Lesson Reader -->
+    <string name="cd_back">Navigate back</string>
+    <string name="lesson_step_format">Step %1$d of %2$d</string>
+    <string name="lesson_key_idea">KEY IDEA</string>
+    <string name="lesson_example_label">REAL-WORLD EXAMPLE</string>
+    <string name="lesson_did_you_know">DID YOU KNOW?</string>
+    <string name="lesson_quick_check">QUICK CHECK</string>
+    <string name="lesson_next">Continue</string>
+    <string name="lesson_previous">Previous</string>
+    <string name="lesson_finish">Complete Lesson</string>
+    <string name="lesson_complete_title">Lesson Complete!</string>
+    <string name="lesson_complete_subtitle">You earned +%1$d XP and moved closer to mastering %2$s.</string>
+    <string name="lesson_practice_cards">Practice Flashcards</string>
+    <string name="lesson_take_quiz">Take Subject Quiz</string>
+    <string name="lesson_back_home">Back to Explore</string>
+    <string name="lesson_completed_badge">Completed</string>
+
+    <!-- Flashcards -->
+    <string name="cards_title">Flashcards</string>
+    <string name="cards_subtitle">Tap a card to flip and test your recall</string>
+    <string name="cards_tap_to_reveal">TAP TO REVEAL ANSWER</string>
+    <string name="cards_tap_to_question">TAP TO SEE PROMPT</string>
+    <string name="cards_again">Review Again</string>
+    <string name="cards_got_it">Got It</string>
+    <string name="cards_shuffle">Shuffle deck</string>
+    <string name="cards_filter_review">To Review</string>
+    <string name="cards_mastered_count">%1$d of %2$d mastered</string>
+    <string name="cards_all_done_title">Deck Mastered!</string>
+    <string name="cards_all_done_body">You have recalled every card in this filter. Reset this deck or explore another subject.</string>
+    <string name="cards_reset_deck">Practice Again</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">Quiz Studio</string>
+    <string name="quiz_subtitle">Short challenges that sharpen what you learn</string>
+    <string name="quiz_mixed_title">Mixed Challenge</string>
+    <string name="quiz_mixed_desc">A quick blend of questions across Science, History, Logic, and Arts.</string>
+    <string name="quiz_question_format">Question %1$d of %2$d</string>
+    <string name="quiz_correct">Spot on!</string>
+    <string name="quiz_incorrect">Good try — here is why:</string>
+    <string name="quiz_next_question">Next Question</string>
+    <string name="quiz_see_results">See Results</string>
+    <string name="quiz_result_title">Challenge Complete</string>
+    <string name="quiz_try_again">Try Again</string>
+    <string name="quiz_back_studio">All Quizzes</string>
+    <string name="quiz_review_missed">Review Explanations</string>
+    <string name="quiz_best_score">Best: %1$d%%</string>
+    <string name="quiz_not_taken">Not taken yet</string>
+    <string name="quiz_start">Start</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Your Progress</string>
+    <string name="progress_subtitle">Steady daily steps add up to deep understanding</string>
+    <string name="progress_overall_mastery">Overall Mastery</string>
+    <string name="progress_weekly_activity">This Week</string>
+    <string name="progress_subjects">By Subject</string>
+    <string name="progress_achievements">Milestones</string>
+    <string name="progress_recent_quizzes">Recent Quizzes</string>
+    <string name="progress_no_quizzes_title">No quizzes completed yet</string>
+    <string name="progress_no_quizzes_body">Finish a short challenge in Quiz Studio to see your history here.</string>
+    <string name="settings_dark_mode">Dark theme</string>
+    <string name="settings_reset_progress">Reset study progress</string>
+    <string name="settings_reset_title">Reset all progress?</string>
+    <string name="settings_reset_message">This clears your completed lessons, flashcard mastery, quiz history, and XP on this device.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_reset">Reset</string>
+    <string name="settings_section">Preferences</string>
+</resources>
